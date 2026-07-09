@@ -230,7 +230,7 @@ function initShareModal() {
     copyLinkBtn.addEventListener('click', () => {
         let currentUrl = window.location.href;
         if (currentUrl.includes('file://')) {
-            currentUrl = 'https://iamprathap.github.io'; // Standard fallback placeholder
+            currentUrl = 'https://rprathap-3003.github.io/prathap-raghavan'; // Live GitHub Pages URL
         }
         navigator.clipboard.writeText(currentUrl).then(() => {
             copyLinkBtn.textContent = '✅ Link Copied!';
